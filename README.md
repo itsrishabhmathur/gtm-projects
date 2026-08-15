@@ -159,6 +159,8 @@ to:
 
 [View Project Document](https://drive.google.com/file/d/1YKB8QpW1TZIsQjhjR80gnkKpBzNO5D7M/view)
 
+[View Full Project →](./projects/fireflies-decision-maker/)
+
 ---
 
 ### 04. GTM Research & AI-Powered Outreach
