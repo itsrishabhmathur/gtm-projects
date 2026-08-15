@@ -105,6 +105,7 @@ A key part of the workflow was **duplicate prevention**. Companies were checked 
 
 [View Project Document](https://drive.google.com/file/d/1Qou1cZXfcRbDdOo9ol2Miu2YCKZLEs5r/view?usp=sharing)
 
+[View Full Project →](./projects/eye-able/)
 ---
 
 ### 03. Decision-Maker Intelligence & Prospect Selection
