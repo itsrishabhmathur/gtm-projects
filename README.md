@@ -59,6 +59,7 @@ An end-to-end healthcare GTM workflow that combines account intelligence, opport
 
 [Part 2: CRM, Outreach & Reply Automation](https://www.loom.com/share/de594464c02842ffb75498195ce6f737)
 
+**[View Full Project →](projects/healthcare-gtm/)**
 ---
 
 ### 02. Eye-Able Account & Accessibility Signal Intelligence
