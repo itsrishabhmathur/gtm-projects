@@ -204,6 +204,8 @@ A GTM research and outreach workflow that combines structured account intelligen
 
 [Watch the workflow walkthrough](https://www.loom.com/share/25ff3fb93c7849c997450160648b45c4)
 
+[View Full Project →](./projects/productboard-gtm/)
+
 ---
 
 ### 05. Three Outbound Intelligence Systems
