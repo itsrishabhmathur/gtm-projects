@@ -267,6 +267,8 @@ The system combines company enrichment, recent news, technology-stack analysis, 
 
 [Watch the three-system walkthrough](https://www.loom.com/share/60c35db456e54ac0a975d4db82ebd3bf)
 
+[View Full Project →](./projects/three-outbound-intelligence-systems/)
+
 ---
 
 ## What These Projects Demonstrate
@@ -346,7 +348,7 @@ My focus is on turning:
 
 [LinkedIn] (https://www.linkedin.com/in/rishabh-mathur7/))
 
-[Email](itsrishabhmathur@gmail.com)
+[Email] itsrishabhmathur@gmail.com
 
 ---
 
