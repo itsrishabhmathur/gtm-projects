@@ -226,8 +226,9 @@ These are intended business benefits rather than measured production results.
 
 ## Project Documentation
 
-PDF:  [View Complete Project Documentation (PDF)](Project-Documentation.pdf)
-Loom Part 1: https://www.loom.com/share/1255de44cce54228b32338c14abe469d
-Loom Part 2: https://www.loom.com/share/fe51427f4c4b422ebfc210a1c178b0fe
-Clay Table: https://app.clay.com/shared-table/share_0tp96r13kNcZeZHiPQh
+- **PDF:** [View Complete Project Documentation (PDF)](Project-Documentation.pdf)
+- **Loom Part 1:** [Watch Workflow Walkthrough](https://www.loom.com/share/1255de44cce54228b32338c14abe469d)
+- **Loom Part 2:** [Watch Automation Walkthrough](https://www.loom.com/share/fe51427f4c4b422ebfc210a1c178b0fe)
+- **Clay Table:** [View Clay Enrichment Table](https://app.clay.com/shared-table/share_0tp96r13kNcZeZHiPQh)
+
 
