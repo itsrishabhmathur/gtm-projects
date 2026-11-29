@@ -271,6 +271,60 @@ The system combines company enrichment, recent news, technology-stack analysis, 
 
 ---
 
+### 06. OLOID – AI-Powered Inbound Lead Qualification & Sales Automation
+
+**Company:** OLOID
+
+**Problem**
+
+Inbound sales teams often spend significant time manually researching companies, qualifying leads, updating CRM records and following up with prospects. This can delay responses and cause valuable opportunities to be missed.
+
+**What I Built**
+
+An end-to-end inbound lead qualification system that captures leads, researches companies using AI, identifies pain points and buying signals, recommends relevant products, updates HubSpot and initiates consent-based WhatsApp conversations.
+
+The system automatically identifies high-intent leads, shares a meeting booking link and notifies the sales team.
+
+**Workflow**
+
+Inbound Form → Google Sheets → Clay Enrichment → AI Qualification → HubSpot → WhatsApp Qualification → Meeting Link → Gmail & Slack Alerts
+
+**Key Capabilities**
+
+* Automated inbound lead capture
+* AI-powered company enrichment
+* Pain point and buying signal identification
+* Product recommendation logic
+* Lead scoring and prioritization
+* Automated CRM contact management
+* SDR follow-up task creation
+* Consent-based WhatsApp outreach
+* Two-way conversational qualification
+* High-intent lead detection
+* Automated sales team notifications
+* Real-time lead processing metrics
+
+**Test Results**
+
+Successfully tested the complete workflow using a simulated Tata Steel inbound lead scenario, which received a lead score of 76 and was classified as High Priority.
+
+**Tools**
+
+`n8n · Clay · AI · Google Sheets · HubSpot · Twilio · WhatsApp · Gmail · Slack · Webhooks · APIs`
+
+**Loom**
+
+* [Watch Part 1](https://www.loom.com/share/1255de44cce54228b32338c14abe469d)
+* [Watch Part 2](https://www.loom.com/share/fe51427f4c4b422ebfc210a1c178b0fe)
+
+**Project Resources**
+
+[View Clay Enrichment Table](https://app.clay.com/shared-table/share_0tp96r13kNcZeZHiPQh)
+
+[View Full Project →](./projects/oloid-inbound-gtm/)
+
+---
+
 ## What These Projects Demonstrate
 
 Across these projects, I focus on building systems around real GTM problems rather than isolated automations.
