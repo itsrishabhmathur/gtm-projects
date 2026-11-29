@@ -434,7 +434,7 @@ Across these projects, I focus on building systems around real GTM problems rath
 
 **GTM & Data**
 
-`Clay · Apollo.io · Google Sheets · HubSpot`
+`Claude Code · Clay · Apollo.io · Prospeo · Google Sheets · HubSpot · Smartlead · Apify`
 
 **Automation**
 
@@ -442,11 +442,11 @@ Across these projects, I focus on building systems around real GTM problems rath
 
 **AI & Intelligence**
 
-`AI-powered research · AI personalization · Account intelligence · Buying-signal analysis`
+`AI-powered research · AI personalization · Account intelligence · Buying-signal analysis · Cold Email Writing`
 
 **Data Sources & APIs**
 
-`Google PageSpeed Insights API · LinkedIn · Company data · Contact data`
+`Google PageSpeed Insights API · LinkedIn · Company data · Contact data · Serper API`
 
 ---
 
