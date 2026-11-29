@@ -325,6 +325,70 @@ Successfully tested the complete workflow using a simulated Tata Steel inbound l
 
 ---
 
+### 07. Paires – Investor Matching & Intelligent Outreach Engine
+
+**Company:** Paires
+
+**Problem**
+
+Raw investor databases often contain duplicate companies, irrelevant investors, missing decision makers and existing relationships. Prioritizing investors based only on their match score can lead to unnecessary outreach and wasted SDR effort.
+
+**What I Built**
+
+An end-to-end investor intelligence system that combines data from multiple sources, resolves duplicate company records, evaluates investor fit, checks outreach eligibility and identifies relevant decision makers.
+
+The system separates investor relevance from outreach permission and gives the SDR one of three clear next actions:
+
+* Ready for Outreach
+* Contact Research Needed
+* Outreach Suppressed
+
+**Workflow**
+
+Apollo → Google Sheets → n8n → Entity Resolution → Clay Research & Scoring → HubSpot → Suppression Check → Contact Matching → Slack → Outcome Tracking
+
+**Key Capabilities**
+
+* Multi-source investor data integration
+* Company domain normalization
+* Entity resolution and duplicate prevention
+* AI-powered investor research
+* Weighted investor scoring out of 100
+* Priority-based investor segmentation
+* Source-independent contact matching
+* Outreach suppression and eligibility checks
+* HubSpot company creation and updates
+* Intelligent SDR action routing
+* Outreach outcome tracking
+
+**Project Results**
+
+* 40 raw investor records processed
+* 34 unique investor companies identified
+* 6 duplicate records removed
+* 6 High Priority investors qualified
+* 3 distinct SDR routing outcomes
+* 2 interconnected n8n workflows
+
+**What Makes It Different**
+
+A strong investor match does not automatically trigger outreach. The system independently evaluates investor fit, outreach eligibility and contact availability before recommending the next action.
+
+The final outreach decision remains under human control.
+
+**Tools**
+
+`Apollo · Google Sheets · n8n · Clay · AI · HubSpot · Slack · Webhooks · APIs`
+
+**Loom**
+
+* [Watch Part 1 – Investor Matching & Qualification](https://www.loom.com/share/6512d393ebd84dd68512febaafe2414f)
+* [Watch Part 2 – Automation & SDR Routing](https://www.loom.com/share/0d9cce6f866144f59d961913790314d5)
+
+[View Full Project →](./projects/paires-investor-matching/)
+
+---
+
 ## What These Projects Demonstrate
 
 Across these projects, I focus on building systems around real GTM problems rather than isolated automations.
