@@ -97,7 +97,7 @@ After receiving the problem response, the system asks whether the lead would lik
 
 ## Complete n8n Workflow
 
-![OLOID Inbound Lead Qualification Workflow](n8n-workflow.webp)
+(https://drive.google.com/file/d/1b6Z0FY9O88w2sBH2ky7kzEl9HvHc0Qvq/view?usp=sharing)
 
 ## Product Matching Logic
 
