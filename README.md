@@ -385,7 +385,7 @@ The final outreach decision remains under human control.
 * [Watch Part 1 – Investor Matching & Qualification](https://www.loom.com/share/6512d393ebd84dd68512febaafe2414f)
 * [Watch Part 2 – Automation & SDR Routing](https://www.loom.com/share/0d9cce6f866144f59d961913790314d5)
 
-[View Full Project →](./projects/paires-investor-matching/)
+[View Full Project →](./paires-investor-matching/)
 
 ---
 
